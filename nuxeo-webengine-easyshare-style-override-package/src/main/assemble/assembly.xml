@@ -24,10 +24,6 @@
         <filter token="STUDIO_PROJECT_VERSION" value="${studio.project.version}" />
       </filterset>
     </copy>
-<!-- upgrade to LTS 2023
-    <copy file="${outdir}/nuxeo-webengine-easyshare-style-override-artifacts.properties" todir="${outdir}/marketplace/install"/>
-    <copy file="${outdir}/nuxeo-webengine-easyshare-style-override-test-artifacts.properties" todir="${outdir}/marketplace/install"/>
--->
     <!-- Base distribution NXR -->
     <copy todir="${outdir}">
       <artifact:file key="org.nuxeo.ecm.distribution:nuxeo-nxr-server::zip" />
